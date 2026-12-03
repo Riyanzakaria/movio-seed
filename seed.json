@@ -1,7 +1,7 @@
 {
  "format": "movio-seed/1",
  "repoId": "movio-seed",
- "generatedAt": "2026-12-03T04:10:26Z",
+ "generatedAt": "2026-12-03T14:59:21Z",
  "providers": [
   {
    "name": "Anichin",
@@ -101,6 +101,19 @@
    "sha256": "2b6b2afb2fb122a691d1e2193b4002b4d5aae53f395fcfe7486e209486d9769b",
    "contentSha256": "b07b0b274be5d3fa4fb8fb9654c8e82c6691bd3414f5dd6ca85d25d9e5e54af0",
    "size": 29068,
+   "lang": "id",
+   "access": "public",
+   "authorization": "public-repository",
+   "rights": "unknown",
+   "proofStage": "playback-verified"
+  },
+  {
+   "name": "Ngefilm",
+   "version": 4,
+   "file": "artifacts/Ngefilm.cs3",
+   "sha256": "f1eb7b6bdf2a2f0eb2e20a794202a1a8eb484dfdf40578650adf96bf8650cb7e",
+   "contentSha256": "bba8a80dea3356274da5c88c36f5306e7b476ffe8cc2dc6ab9db41ca021c0afe",
+   "size": 32253,
    "lang": "id",
    "access": "public",
    "authorization": "public-repository",
