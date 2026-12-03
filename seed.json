@@ -1,7 +1,7 @@
 {
  "format": "movio-seed/1",
  "repoId": "movio-seed",
- "generatedAt": "2026-12-03T16:51:06Z",
+ "generatedAt": "2026-12-03T20:02:56Z",
  "providers": [
   {
    "name": "Anichin",
@@ -104,6 +104,32 @@
    "lang": "id",
    "access": "public",
    "authorization": "public-repository",
+   "rights": "unknown",
+   "proofStage": "playback-verified"
+  },
+  {
+   "name": "Pusatmovie",
+   "version": 1,
+   "file": "artifacts/Pusatmovie.cs3",
+   "sha256": "9853fcff5ef8c5f2d9efe858f62c1a6b1e39e2b58a466bce038e5976cd9e9a8c",
+   "contentSha256": "8198ceb3097796d375705b6414c84e32b7ed91645444559d97010850cb373543",
+   "size": 24342,
+   "lang": "id",
+   "access": "public",
+   "authorization": "public-repository",
+   "rights": "unknown",
+   "proofStage": "playback-verified"
+  },
+  {
+   "name": "Donghuastream",
+   "version": 2,
+   "file": "artifacts/Donghuastream.cs3",
+   "sha256": "f81a01e4ecf2cc9033f1d6268b949f080daaee64173882b1faaf68e15d768cda",
+   "contentSha256": "4b70b4e45c64c08a5a1f3b354fd41c46a9fc4e839c0b8b64ccf801d54caf9221",
+   "size": 18864,
+   "lang": "id",
+   "access": "public",
+   "authorization": "first-party",
    "rights": "unknown",
    "proofStage": "playback-verified"
   }
