@@ -1,7 +1,7 @@
 {
  "format": "movio-seed/1",
  "repoId": "movio-seed",
- "generatedAt": "2026-12-03T14:59:21Z",
+ "generatedAt": "2026-12-03T16:51:06Z",
  "providers": [
   {
    "name": "Anichin",
@@ -67,19 +67,6 @@
    "authorization": "public-repository",
    "rights": "unknown",
    "proofStage": "playback-verified"
-  },
-  {
-   "name": "Budi",
-   "version": 3,
-   "file": "artifacts/Budi.cs3",
-   "sha256": "8be4d1ef636ee99bd81b9dc7695e8c36cbe6d01e52a5cc206a62c1a2d9b7c2d7",
-   "contentSha256": "2df18a0f964ac6b55a0961aca98852d96adca40578d5ba3e5bdb5f2d01f8a3d1",
-   "size": 17375,
-   "lang": "id",
-   "access": "authentication-required",
-   "authorization": "public-repository",
-   "rights": "unknown",
-   "proofStage": "executed"
   },
   {
    "name": "Kawanfilm",
